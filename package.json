@@ -19,7 +19,7 @@
     "prepare": "lefthook install"
   },
   "dependencies": {
-    "react-error-boundary": "^6.1.1"
+    "react-error-boundary": "^6.1.2"
   },
   "devDependencies": {
     "lefthook": "^2.1.3",
